@@ -1,5 +1,5 @@
-// Problem: Kids With the Greatest Number of Candies (https://leetcode.com/submissions/detail/2006430601/)
-// Runtime: 0 ms | Memory: 10.5 MB
+// Problem: Kids With the Greatest Number of Candies (https://leetcode.com/submissions/detail/2006432948/)
+// Runtime: 0 ms | Memory: 10.3 MB
 
 /**
  * Note: The returned array must be malloced, assume caller calls free().
