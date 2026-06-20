@@ -1,4 +1,4 @@
-// Problem: Create Grid With Exactly One Path (https://leetcode.com/submissions/detail/2039908361/)
+// Problem: Create Grid With Exactly One Path (https://leetcode.com/submissions/detail/2039908712/)
 // Runtime: 0 ms | Memory: 12 MB
 
 #include <stdlib.h>
