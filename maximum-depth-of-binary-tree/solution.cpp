@@ -1,5 +1,5 @@
-// Problem: Maximum Depth of Binary Tree (https://leetcode.com/submissions/detail/2139623038/)
-// Runtime: 0 ms | Memory: 22.2 MB
+// Problem: Maximum Depth of Binary Tree (https://leetcode.com/submissions/detail/2139630904/)
+// Runtime: 0 ms | Memory: 22.3 MB
 
 /**
  * Definition for a binary tree node.
