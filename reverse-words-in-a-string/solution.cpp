@@ -1,23 +1,32 @@
-// Problem: Reverse Words in a String (https://leetcode.com/submissions/detail/2144824005/)
-// Runtime: 3 ms | Memory: 11.1 MB
+// Problem: Reverse Words in a String (https://leetcode.com/submissions/detail/2144824717/)
+// Runtime: 0 ms | Memory: 9.8 MB
 
 class Solution {
 public:
     string reverseWords(string s) {
-        stringstream ss(s);
-        string word;
-        vector<string> words;
+        reverse(s.begin(), s.end());
         
-        while (ss >> word) {
-            words.push_back(word);
+        int n = s.length();
+        int idx = 0; // Pointer for placement
+        
+        for (int start = 0; start < n; ++start) {
+            if (s[start] != ' ') {
+                // Add a space before word (except for the first word)
+                if (idx != 0) s[idx++] = ' ';
+                
+                int end = start;
+                while (end < n && s[end] != ' ') {
+                    s[idx++] = s[end++];
+                }
+                
+                // Reverse the current word in its new position
+                reverse(s.begin() + idx - (end - start), s.begin() + idx);
+                
+                start = end;
+            }
         }
         
-        string result = "";
-        for (int i = words.size() - 1; i >= 0; --i) {
-            result += words[i];
-            if (i > 0) result += " ";
-        }
-        
-        return result;
+        s.resize(idx);
+        return s;
     }
 };
