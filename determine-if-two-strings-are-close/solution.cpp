@@ -1,30 +1,23 @@
-// Problem: Determine if Two Strings Are Close (https://leetcode.com/submissions/detail/2179720866/)
-// Runtime: 37 ms | Memory: 23.6 MB
+// Problem: Determine if Two Strings Are Close (https://leetcode.com/submissions/detail/2179721653/)
+// Runtime: 13 ms | Memory: 23.3 MB
 
 class Solution {
 public:
     bool closeStrings(string word1, string word2) {
-        if (word1.length() != word2.length()) {
-            return false;
-    }
-    vector<int> freq1(26, 0);
+       if (word1.length() != word2.length()) return false;
+
+        vector<int> freq1(26, 0);
         vector<int> freq2(26, 0);
-        unordered_set<char> set1;
-        unordered_set<char> set2;
+        int mask1 = 0, mask2 = 0;
 
-        for (char c : word1) {
-            freq1[c - 'a']++;
-            set1.insert(c);
-        }
+        for (int i = 0; i < word1.length(); ++i) {
+            freq1[word1[i] - 'a']++;
+            mask1 |= (1 << (word1[i] - 'a'));
 
-        for (char c : word2) {
-            freq2[c - 'a']++;
-            set2.insert(c);
+            freq2[word2[i] - 'a']++;
+            mask2 |= (1 << (word2[i] - 'a'));
         }
-
-        if (set1 != set2) {
-            return false;
-        }
+        if (mask1 != mask2) return false;
 
         sort(freq1.begin(), freq1.end());
         sort(freq2.begin(), freq2.end());
