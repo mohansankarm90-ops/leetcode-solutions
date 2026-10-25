@@ -1,5 +1,5 @@
-// Problem: Equal Row and Column Pairs (https://leetcode.com/submissions/detail/2180204551/)
-// Runtime: 10 ms | Memory: 31.4 MB
+// Problem: Equal Row and Column Pairs (https://leetcode.com/submissions/detail/2181486208/)
+// Runtime: 10 ms | Memory: 31.2 MB
 
 class Solution {
 public:
