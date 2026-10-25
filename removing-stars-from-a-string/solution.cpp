@@ -1,19 +1,20 @@
-// Problem: Removing Stars From a String (https://leetcode.com/submissions/detail/2181482768/)
-// Runtime: 23 ms | Memory: 28 MB
+// Problem: Removing Stars From a String (https://leetcode.com/submissions/detail/2181483376/)
+// Runtime: 9 ms | Memory: 26 MB
 
 class Solution {
 public:
     string removeStars(string s) {
-        string res = "";
-        for (char c : s) {
-            if (c == '*') {
-                if (!res.empty()) {
-                    res.pop_back();
+        int j = 0; // Points to the next available write position
+        for (int i = 0; i < s.length(); ++i) {
+            if (s[i] == '*') {
+                if (j > 0) {
+                    j--; // "Pop" the last valid character by moving the write pointer back
                 }
             } else {
-                res.push_back(c);
+                s[j++] = s[i]; // Write the character and advance
             }
         }
-        return res;
+        s.resize(j); // Resize the string to the final valid length
+        return s;
     }
 };
