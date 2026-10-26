@@ -1,5 +1,5 @@
-// Problem: Asteroid Collision (https://leetcode.com/submissions/detail/2182007428/)
-// Runtime: 1 ms | Memory: 21.3 MB
+// Problem: Asteroid Collision (https://leetcode.com/submissions/detail/2182007490/)
+// Runtime: 0 ms | Memory: 21.6 MB
 
 class Solution {
 public:
