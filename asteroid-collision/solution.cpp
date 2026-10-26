@@ -1,9 +1,11 @@
-// Problem: Asteroid Collision (https://leetcode.com/submissions/detail/2182007490/)
-// Runtime: 0 ms | Memory: 21.6 MB
+// Problem: Asteroid Collision (https://leetcode.com/submissions/detail/2182007771/)
+// Runtime: 0 ms | Memory: 21.4 MB
 
-class Solution {
+class Solution 
+{
 public:
-    vector<int> asteroidCollision(vector<int>& asteroids) {
+    vector<int> asteroidCollision(vector<int>& asteroids) 
+    {
         vector<int> st;
         
         for (int ast : asteroids)
