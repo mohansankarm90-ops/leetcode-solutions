@@ -1,47 +1,39 @@
-// Problem: Decode String (https://leetcode.com/submissions/detail/2183161578/)
-// Runtime: 2 ms | Memory: 9.5 MB
+// Problem: Decode String (https://leetcode.com/submissions/detail/2183161852/)
+// Runtime: 0 ms | Memory: 9.3 MB
 
-class Solution 
-{
+class Solution {
 public:
-    string decodeString(string s) 
-    {
-        stack<int> countStack;
-        stack<string> stringStack;
-        string currentStr = "";
-        int currentNum = 0;
-        
-        for (char c : s) {
-            if (isdigit(c)) 
-            {
-                currentNum = currentNum * 10 + (c - '0');
-            }
-             else if (c == '[') 
-            {   countStack.push(currentNum);
-                stringStack.push(currentStr);
-                currentNum = 0;
-                currentStr = "";
-            }
-             else if (c == ']') 
-            {
-                int repeatTimes = countStack.top();
-                countStack.pop();
-                
-                string prevStr = stringStack.top();
-                stringStack.pop();
+    string solve(string& s, int& i) {
+        string curr = "";
 
-                string expandedStr = "";
-                for (int i = 0; i < repeatTimes; ++i) 
-                {
-                    expandedStr += currentStr;
+        while (i < s.size() && s[i] != ']') {
+            if (isdigit(s[i])) {
+                int k = 0;
+
+                while (i < s.size() && isdigit(s[i])) {
+                    k = k * 10 + (s[i] - '0');
+                    i++;
                 }
-                currentStr = prevStr + expandedStr;
-            } 
-            else 
-            {
-                currentStr += c;
+
+                i++;
+
+                string decoded = solve(s, i);
+                i++;
+                while (k--) {
+                    curr += decoded;
+                }
+            }
+            else {
+                curr += s[i];
+                i++;
             }
         }
-        return currentStr;
+
+        return curr;
+    }
+
+    string decodeString(string s) {
+        int i = 0;
+        return solve(s, i);
     }
 };
