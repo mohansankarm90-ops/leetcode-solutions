@@ -1,5 +1,5 @@
-// Problem: Delete the Middle Node of a Linked List (https://leetcode.com/submissions/detail/2184509516/)
-// Runtime: 4 ms | Memory: 312.1 MB
+// Problem: Delete the Middle Node of a Linked List (https://leetcode.com/submissions/detail/2184509616/)
+// Runtime: 2 ms | Memory: 312 MB
 
 class Solution {
 public:
