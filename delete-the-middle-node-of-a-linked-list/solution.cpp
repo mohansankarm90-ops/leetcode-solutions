@@ -1,10 +1,10 @@
-// Problem: Delete the Middle Node of a Linked List (https://leetcode.com/submissions/detail/2184508497/)
-// Runtime: 4 ms | Memory: 312.2 MB
+// Problem: Delete the Middle Node of a Linked List (https://leetcode.com/submissions/detail/2184508672/)
+// Runtime: 2 ms | Memory: 312 MB
 
 class Solution {
 public:
     ListNode* deleteMiddle(ListNode* head) {
-         if(! head-> next) return NULL;
+        if(! head-> next) return NULL;
         ListNode* slow = head;
         ListNode* fast = head -> next;
         while(true)
