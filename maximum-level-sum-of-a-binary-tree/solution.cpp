@@ -1,39 +1,46 @@
-// Problem: Maximum Level Sum of a Binary Tree (https://leetcode.com/submissions/detail/2191425039/)
-// Runtime: 6 ms | Memory: 109.1 MB
+// Problem: Maximum Level Sum of a Binary Tree (https://leetcode.com/submissions/detail/2191425338/)
+// Runtime: 2 ms | Memory: 109.5 MB
 
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ * };
+ */
 class Solution {
 public:
     int maxLevelSum(TreeNode* root) {
-        if (!root) return 0;
-
         queue<TreeNode*> q;
         q.push(root);
 
-        int max_sum = INT_MIN;
-        int ans_level = 0;
-        int current_level = 1;
+        int level=0,ans=1;
+        long long best=LLONG_MIN;
 
-        while (!q.empty()) {
-            int level_size = q.size();
-            int current_level_sum = 0;
+        while(!q.empty()){
+            int sz=q.size();
+            long long sum=0;
+            level++;
 
-            for (int i = 0; i < level_size; ++i) {
-                TreeNode* node = q.front();
+            while(sz--){
+                auto node=q.front();
                 q.pop();
-                current_level_sum += node->val;
 
-                if (node->left) q.push(node->left);
-                if (node->right) q.push(node->right);
+                sum+=node->val;
+
+                if(node->left) q.push(node->left);
+                if(node->right) q.push(node->right);
             }
 
-            if (current_level_sum > max_sum) {
-                max_sum = current_level_sum;
-                ans_level = current_level;
+            if(sum>best){
+                best=sum;
+                ans=level;
             }
-
-            current_level++;
         }
-
-        return ans_level;
+        return ans;
     }
 };
