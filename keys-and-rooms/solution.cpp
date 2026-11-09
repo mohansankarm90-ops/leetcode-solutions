@@ -1,5 +1,5 @@
-// Problem: Keys and Rooms (https://leetcode.com/submissions/detail/2192470742/)
-// Runtime: 0 ms | Memory: 14.2 MB
+// Problem: Keys and Rooms (https://leetcode.com/submissions/detail/2192470836/)
+// Runtime: 1 ms | Memory: 14.2 MB
 
 class Solution {
 public:
@@ -8,7 +8,7 @@ public:
         int n = rooms.size();
         vector<bool> visited(n, false);
         
-        // Start DFS traversal from room 0
+        // Start DFS traversal 
         dfs(0, rooms, visited);
         
         // Check if all rooms were visited
