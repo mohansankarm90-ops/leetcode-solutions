@@ -1,5 +1,5 @@
-// Problem: Keys and Rooms (https://leetcode.com/submissions/detail/2192470836/)
-// Runtime: 1 ms | Memory: 14.2 MB
+// Problem: Keys and Rooms (https://leetcode.com/submissions/detail/2192470983/)
+// Runtime: 0 ms | Memory: 14.3 MB
 
 class Solution {
 public:
