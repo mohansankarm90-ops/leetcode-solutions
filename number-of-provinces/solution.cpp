@@ -1,33 +1,28 @@
-// Problem: Number of Provinces (https://leetcode.com/submissions/detail/2192942594/)
-// Runtime: 1 ms | Memory: 19.2 MB
+// Problem: Number of Provinces (https://leetcode.com/submissions/detail/2192942833/)
+// Runtime: 1 ms | Memory: 19.8 MB
 
 class Solution {
-private:
-    void dfs(int node, const vector<vector<int>>& isConnected, vector<bool>& visited) {
-        visited[node] = true;
-        
-        for (int j = 0; j < isConnected.size(); ++j) {
-            // If city 'node' is connected to city 'j' and 'j' hasn't been visited yet
-            if (isConnected[node][j] == 1 && !visited[j]) {
-                dfs(j, isConnected, visited);
-            }
-        }
-    }
-
 public:
     int findCircleNum(vector<vector<int>>& isConnected) {
-        int n = isConnected.size();
-        vector<bool> visited(n, false);
-        int provinces = 0;
-        
-        for (int i = 0; i < n; ++i) {
-            // If the city hasn't been visited, it means we found a new province
-            if (!visited[i]) {
-                provinces++;
-                dfs(i, isConnected, visited);
+        vector<bool> visited (isConnected.size(), false);
+        int num_prov=0;
+        for(int i = 0; i < isConnected.size(); i++){
+            if (visited[i]) continue;
+            num_prov+=1;
+            stack<int> s;
+            s.push(i);
+            visited[i]=true;
+            while (!s.empty()){
+                int cur = s.top();
+                s.pop();
+                for(int j=0; j < isConnected.size();j++){
+                    if (isConnected[cur][j] && (!visited[j])){
+                        s.push(j);
+                        visited[j]=true;
+                    }
+                }
             }
         }
-        
-        return provinces;
+        return num_prov;
     }
 };
