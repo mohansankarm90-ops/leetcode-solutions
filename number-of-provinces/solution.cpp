@@ -1,10 +1,9 @@
-// Problem: Number of Provinces (https://leetcode.com/submissions/detail/2192943324/)
-// Runtime: 1 ms | Memory: 19.7 MB
+// Problem: Number of Provinces (https://leetcode.com/submissions/detail/2192943879/)
+// Runtime: 3 ms | Memory: 19.8 MB
 
-class Solution
-{
+class Solution {
 public:
-    int findCircleNum(vector<vector<int>>& isConnected) 
+    int findCircleNum(vector<vector<int>>& isConnected)
     {
         vector<bool> visited (isConnected.size(), false);
         int num_prov=0;
