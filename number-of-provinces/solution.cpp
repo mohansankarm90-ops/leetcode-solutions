@@ -1,5 +1,5 @@
-// Problem: Number of Provinces (https://leetcode.com/submissions/detail/2192943879/)
-// Runtime: 3 ms | Memory: 19.8 MB
+// Problem: Number of Provinces (https://leetcode.com/submissions/detail/2192943978/)
+// Runtime: 0 ms | Memory: 19.8 MB
 
 class Solution {
 public:
