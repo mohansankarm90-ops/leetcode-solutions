@@ -1,25 +1,28 @@
-// Problem: Evaluate Division (https://leetcode.com/submissions/detail/2197194029/)
-// Runtime: 0 ms | Memory: 11.9 MB
+// Problem: Evaluate Division (https://leetcode.com/submissions/detail/2197194435/)
+// Runtime: 0 ms | Memory: 11.5 MB
 
-class Solution {
+class Solution
+{
 private:
-    // Helper function for DFS traversal to find the path product
-    double dfs(string curr, string target, unordered_map<string, unordered_map<string, double>>& graph, unordered_set<string>& visited, double accumulatedProduct) {
+    double dfs(string curr, string target, unordered_map<string, unordered_map<string, double>>& graph, unordered_set<string>& visited, double accumulatedProduct) 
+    {
         if (curr == target) return accumulatedProduct;
         visited.insert(curr);
         
-        for (auto& neighbor : graph[curr]) {
+        for (auto& neighbor : graph[curr]) 
+        {
             string nextNode = neighbor.first;
             double weight = neighbor.second;
             
-            if (visited.find(nextNode) == visited.end()) {
+            if (visited.find(nextNode) == visited.end()) 
+            {
                 double result = dfs(nextNode, target, graph, visited, accumulatedProduct * weight);
-                if (result != -1.0) {
+                if (result != -1.0) 
+                {
                     return result;
                 }
             }
         }
-        
         return -1.0;
     }
 
