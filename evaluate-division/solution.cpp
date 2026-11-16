@@ -1,5 +1,5 @@
-// Problem: Evaluate Division (https://leetcode.com/submissions/detail/2197193870/)
-// Runtime: 3 ms | Memory: 11.6 MB
+// Problem: Evaluate Division (https://leetcode.com/submissions/detail/2197193942/)
+// Runtime: 1 ms | Memory: 11.6 MB
 
 class Solution {
 private:
@@ -58,7 +58,6 @@ public:
                 results.push_back(ans);
             }
         }
-        
         return results;
     }
 };
