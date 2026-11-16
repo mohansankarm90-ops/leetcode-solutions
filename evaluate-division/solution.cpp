@@ -1,5 +1,5 @@
-// Problem: Evaluate Division (https://leetcode.com/submissions/detail/2197193396/)
-// Runtime: 0 ms | Memory: 11.6 MB
+// Problem: Evaluate Division (https://leetcode.com/submissions/detail/2197193870/)
+// Runtime: 3 ms | Memory: 11.6 MB
 
 class Solution {
 private:
@@ -24,11 +24,12 @@ private:
     }
 
 public:
-    vector<double> calcEquation(vector<vector<string>>& equations, vector<double>& values, vector<vector<string>>& queries) {
+    vector<double> calcEquation(vector<vector<string>>& equations, vector<double>& values, vector<vector<string>>& queries) 
+    {
         unordered_map<string, unordered_map<string, double>> graph;
         
-        // Step 1: Build the graph
-        for (int i = 0; i < equations.size(); ++i) {
+        for (int i = 0; i < equations.size(); ++i)
+        {
             string u = equations[i][0];
             string v = equations[i][1];
             double val = values[i];
@@ -39,16 +40,19 @@ public:
         
         vector<double> results;
         
-        // Step 2: Process each query using DFS
-        for (const auto& query : queries) {
+        for (const auto& query : queries) 
+        {
             string start = query[0];
             string end = query[1];
             
-            if (graph.find(start) == graph.end() || graph.find(end) == graph.end()) {
+            if (graph.find(start) == graph.end() || graph.find(end) == graph.end()) 
+            {
                 results.push_back(-1.0);
-            } else if (start == end) {
+            } else if (start == end) 
+            {
                 results.push_back(1.0);
-            } else {
+            } else 
+            {
                 unordered_set<string> visited;
                 double ans = dfs(start, end, graph, visited, 1.0);
                 results.push_back(ans);
