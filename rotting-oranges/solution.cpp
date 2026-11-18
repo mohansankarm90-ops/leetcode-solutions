@@ -1,4 +1,4 @@
-// Problem: Rotting Oranges (https://leetcode.com/submissions/detail/2198563912/)
+// Problem: Rotting Oranges (https://leetcode.com/submissions/detail/2198564004/)
 // Runtime: 1 ms | Memory: 16.8 MB
 
 class Solution 
