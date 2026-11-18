@@ -1,5 +1,5 @@
-// Problem: Rotting Oranges (https://leetcode.com/submissions/detail/2198564004/)
-// Runtime: 1 ms | Memory: 16.8 MB
+// Problem: Rotting Oranges (https://leetcode.com/submissions/detail/2198564381/)
+// Runtime: 0 ms | Memory: 16.6 MB
 
 class Solution 
 {
@@ -12,10 +12,14 @@ public:
         int freshCount = 0;
         for (int r = 0; r < m; ++r) 
         {
-            for (int c = 0; c < n; ++c) {
-                if (grid[r][c] == 2) {
+            for (int c = 0; c < n; ++c) 
+            {
+                if (grid[r][c] == 2) 
+                {
                     q.push({r, c});
-                } else if (grid[r][c] == 1) {
+                }
+                else if (grid[r][c] == 1) 
+                {
                     freshCount++;
                 }
             }
