@@ -1,18 +1,21 @@
-// Problem: Kth Largest Element in an Array (https://leetcode.com/submissions/detail/2199175706/)
-// Runtime: 37 ms | Memory: 72.4 MB
+// Problem: Kth Largest Element in an Array (https://leetcode.com/submissions/detail/2199175984/)
+// Runtime: 40 ms | Memory: 72.5 MB
 
-class Solution {
+class Solution 
+{
 public:
-    int findKthLargest(vector<int>& nums, int k) {
+    int findKthLargest(vector<int>& nums, int k) 
+    {
         priority_queue<int, vector<int>, greater<int>> minHeap;
 
-        for (int num : nums) {
+        for (int num : nums)
+        {
             minHeap.push(num);
-            if (minHeap.size() > k) {
+            if (minHeap.size() > k) 
+            {
                 minHeap.pop();
             }
         }
-
         return minHeap.top();
     }
 };
