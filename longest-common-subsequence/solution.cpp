@@ -1,38 +1,31 @@
-// Problem: Longest Common Subsequence (https://leetcode.com/submissions/detail/2207413991/)
-// Runtime: 20 ms | Memory: 9.1 MB
+// Problem: Longest Common Subsequence (https://leetcode.com/submissions/detail/2207415126/)
+// Runtime: 1 ms | Memory: 8.7 MB
 
 class Solution 
 {
 public:
-    int longestCommonSubsequence(string text1, string text2) 
+    int longestCommonSubsequence(string a, string b) 
     {
-        int m = text1.size();
-        int n = text2.size();
-        if (m < n) 
-        {
-            swap(text1, text2);
-            swap(m, n);
-        }
+        int n = a.size(), W = (n + 63) / 64;
+        vector<vector<uint64_t>> M(26, vector<uint64_t>(W, 0));  
+        for (int i = 0; i < n; i++) M[a[i]-'a'][i >> 6] |= 1ULL << (i & 63);
 
-        vector<int> dp(n + 1, 0);
-
-        for (int i = 1; i <= m; ++i) 
+        vector<uint64_t> V(W, ~0ULL);                             
+        for (char c : b) 
         {
-            int prevDiag = 0; 
-            for (int j = 1; j <= n; ++j) 
-            {
-                int temp = dp[j]; 
-                if (text1[i - 1] == text2[j - 1]) 
-                {
-                    dp[j] = prevDiag + 1;
-                } 
-                else 
-                {
-                    dp[j] = max(dp[j], dp[j - 1]);
-                }
-                prevDiag = temp;
+            const auto& m = M[c - 'a'];
+            uint64_t carry = 0;
+            for (int w = 0; w < W; w++) 
+            {                         
+                uint64_t u = V[w] & m[w];
+                uint64_t s1 = V[w] + u;     uint64_t c1 = s1 < V[w];
+                uint64_t s2 = s1 + carry;   uint64_t c2 = s2 < s1;
+                carry = c1 | c2;
+                V[w] = s2 | (V[w] & ~m[w]);
             }
         }
-        return dp[n];
-    }
+    int zeros = 0;                                             
+    for (int i = 0; i < n; i++) if (!((V[i >> 6] >> (i & 63)) & 1)) zeros++;
+    return zeros;
+}
 };
