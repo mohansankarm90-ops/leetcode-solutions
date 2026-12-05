@@ -1,73 +1,83 @@
-// Problem: Implement Trie (Prefix Tree) (https://leetcode.com/submissions/detail/2209779429/)
-// Runtime: 37 ms | Memory: 50.6 MB
+// Problem: Implement Trie (Prefix Tree) (https://leetcode.com/submissions/detail/2209780409/)
+// Runtime: 38 ms | Memory: 50.6 MB
 
 class Trie 
 {
-private:
-    struct TrieNode 
+public:
+
+    struct Node 
     {
-        TrieNode* children[26];
+        Node* child[26];
         bool isEnd;
 
-        TrieNode() : isEnd(false) 
+        Node() 
         {
-            for (int i = 0; i < 26; ++i) 
+            isEnd = false;
+
+            for(int i = 0; i < 26; i++) 
             {
-                children[i] = nullptr;
+                child[i] = nullptr;
             }
         }
     };
 
-    TrieNode* root;
+    Node* root;
 
-public:
     Trie() 
     {
-        root = new TrieNode();
+        root = new Node();
     }
 
     void insert(string word) 
     {
-        TrieNode* curr = root;
-        for (char c : word) 
+        Node* curr = root;
+
+        for(char ch : word) 
         {
-            int idx = c - 'a';
-            if (curr->children[idx] == nullptr) 
+            int index = ch - 'a';
+
+            if(curr->child[index] == nullptr) 
             {
-                curr->children[idx] = new TrieNode();
+                curr->child[index] = new Node();
             }
-            curr = curr->children[idx];
+
+            curr = curr->child[index];
         }
+
         curr->isEnd = true;
     }
 
     bool search(string word) 
     {
-        TrieNode* curr = root;
-        for (char c : word) 
+        Node* curr = root;
+
+        for(char ch : word) 
         {
-            int idx = c - 'a';
-            if (curr->children[idx] == nullptr) 
+            int index = ch - 'a';
+
+            if(curr->child[index] == nullptr) 
             {
                 return false;
             }
-            curr = curr->children[idx];
+            curr = curr->child[index];
         }
         return curr->isEnd;
     }
-
     bool startsWith(string prefix) 
     {
-        TrieNode* curr = root;
-        for (char c : prefix) 
+        Node* curr = root;
+
+        for(char ch : prefix) 
         {
-            int idx = c - 'a';
-            if (curr->children[idx] == nullptr) 
+            int index = ch - 'a';
+
+            if(curr->child[index] == nullptr) 
             {
                 return false;
             }
-            curr = curr->children[idx];
+            curr = curr->child[index];
         }
+
         return true;
     }
 };
