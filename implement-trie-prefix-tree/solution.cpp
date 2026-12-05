@@ -1,5 +1,5 @@
-// Problem: Implement Trie (Prefix Tree) (https://leetcode.com/submissions/detail/2209780622/)
-// Runtime: 35 ms | Memory: 50.6 MB
+// Problem: Implement Trie (Prefix Tree) (https://leetcode.com/submissions/detail/2209780730/)
+// Runtime: 33 ms | Memory: 50.3 MB
 
 class Trie 
 {
