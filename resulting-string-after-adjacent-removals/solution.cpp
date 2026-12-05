@@ -1,28 +1,32 @@
-// Problem: Resulting String After Adjacent Removals (https://leetcode.com/submissions/detail/2209781533/)
-// Runtime: 55 ms | Memory: 50 MB
+// Problem: Resulting String After Adjacent Removals (https://leetcode.com/submissions/detail/2209782094/)
+// Runtime: 33 ms | Memory: 49.3 MB
 
 class Solution 
 {
 public:
     string resultingString(string s) 
     {
-        string st;
-        st.reserve(s.size());
-
-        for (char ch : s) 
+        int writeIndex = 0;
+        for (int readIndex = 0; readIndex < (int)s.size(); readIndex++) 
         {
-            if (!st.empty()) 
+            char current = s[readIndex];
+            if (writeIndex > 0 && areConsecutive(s[writeIndex - 1], current)) 
             {
-                int diff = abs(st.back() - ch);
-                if (diff == 1 || diff == 25) 
-                {
-                    st.pop_back();
-                    continue;
-                }
+                writeIndex--;
+            } 
+            else 
+            {
+                s[writeIndex] = current;
+                writeIndex++;
             }
-            st.push_back(ch);
         }
+        return s.substr(0, writeIndex);
+    }
 
-        return st;
+private:
+    bool areConsecutive(char first, char second) 
+    {
+        int difference = abs(first - second);
+        return difference == 1 || difference == 25;
     }
 };
