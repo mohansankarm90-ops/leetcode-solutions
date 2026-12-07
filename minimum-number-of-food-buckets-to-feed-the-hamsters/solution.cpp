@@ -1,5 +1,5 @@
-// Problem: Minimum Number of Food Buckets to Feed the Hamsters (https://leetcode.com/submissions/detail/2211263837/)
-// Runtime: 3 ms | Memory: 12.9 MB
+// Problem: Minimum Number of Food Buckets to Feed the Hamsters (https://leetcode.com/submissions/detail/2211263920/)
+// Runtime: 0 ms | Memory: 12.8 MB
 
 class Solution 
 {
