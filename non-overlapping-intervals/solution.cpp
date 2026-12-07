@@ -1,30 +1,45 @@
-// Problem: Non-overlapping Intervals (https://leetcode.com/submissions/detail/2211266021/)
-// Runtime: 54 ms | Memory: 93.8 MB
+// Problem: Non-overlapping Intervals (https://leetcode.com/submissions/detail/2211266681/)
+// Runtime: 8 ms | Memory: 99.3 MB
 
 class Solution 
 {
 public:
-    int eraseOverlapIntervals(vector<vector<int>>& intervals) 
+    int eraseOverlapIntervals(vector<vector<int>>& I) 
     {
-        if (intervals.empty()) return 0;
-        sort(intervals.begin(), intervals.end(), [](const vector<int>& a, const vector<int>& b) 
-        {
-            return a[1] < b[1];
-        });
+        if(I.empty())return 0;
 
-        int removals = 0;
-        int prevEnd = intervals[0][1];
-        for (size_t i = 1; i < intervals.size(); ++i) 
+        int mn=INT_MAX,mx=INT_MIN;
+
+        for(vector<int>&i:I)
         {
-            if (intervals[i][0] < prevEnd) 
+            mn=min(mn,i[1]);
+            mx=max(mx,i[1]);
+        }
+
+        int offset=-mn;
+        int range=mx-mn+1;
+
+        vector<int>start(range,INT_MIN);
+
+        for(vector<int>&i:I)
+        {
+            int e=i[1]+offset;
+            start[e]=max(start[e],i[0]);
+        }
+        int last=INT_MIN,c=0;
+        for(int e=0;e<range;e++)
+        {
+            if(start[e]!=INT_MIN)
             {
-                removals++;
-            }
-            else 
-            {
-                prevEnd = intervals[i][1];
+                int realEnd=e-offset;
+
+                if(start[e]>=last)
+                {
+                    c++;
+                    last=realEnd;
+                }
             }
         }
-        return removals;
+        return I.size()-c;
     }
 };
