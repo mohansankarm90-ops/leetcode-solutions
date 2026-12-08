@@ -1,0 +1,38 @@
+name: Auto-Update Solved Table
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Problem Table
+        run: |
+          python3 - << 'EOF'
+          import os
+          rows = []
+          for d in sorted(os.listdir('.')):
+              if os.path.isdir(d) and not d.startswith('.'):
+                  files = [f for f in os.listdir(d) if not f.endswith('.md')]
+                  if files:
+                      ext = files[0].split('.')[-1].upper()
+                      lang = 'C++' if ext == 'CPP' else ext
+                      title = d.replace('-', ' ').title()
+                      rows.append(f'| {len(rows)+1} | [{title}](./{d}/{files[0]}) | {lang} |')
+          table = f'## 📚 Solved Problems ({len(rows)})
+
+| # | Problem | Language |
+|---|---|---|
+' + '\n'.join(rows) + '\n'
+          readme = open('README.md', encoding='utf-8').read().split('## 📚 Solved Problems')[0].rstrip()
+          open('README.md', 'w', encoding='utf-8').write(readme + '\n\n' + table)
+          EOF
+      - name: Commit Table
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update solved problems index" && git push)
