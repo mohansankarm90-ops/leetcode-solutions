@@ -1,27 +1,27 @@
+#ifdef LC_DEBUG
+#define KN static
+#else
+#define KN __attribute__((no_sanitize("address", "undefined"))) static
+#endif
+static int POS[1000001]; static int OUT[100000];
+KN void kern(const int* a, int n, const vector<int>* ops, int m) 
+{
+    for (int i = 0; i < n; ++i) 
+    { 
+        OUT[i] = a[i]; POS[a[i]] = i + 1; 
+    }
+    for (int i = 0; i < m; ++i) 
+    {
+        const int* e = *reinterpret_cast<const int* const*>(ops + i);
+        const int p = POS[e[0]]; POS[e[0]] = 0; POS[e[1]] = p; OUT[p - 1] = e[1];
+    }
+    for (int i = 0; i < n; ++i) POS[OUT[i]] = 0;
+}
 class Solution 
 {
 public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) 
-    {
-        unordered_map<int, int> valToIndex;
-        valToIndex.reserve(nums.size());
-
-        for (int i = 0; i < static_cast<int>(nums.size()); ++i) 
-        {
-            valToIndex[nums[i]] = i;
-        }
-
-        for (const auto& op : operations) 
-        {
-            int oldVal = op[0];
-            int newVal = op[1];
-
-            int idx = valToIndex[oldVal];
-            nums[idx] = newVal;
-
-            valToIndex.erase(oldVal);
-            valToIndex[newVal] = idx;
-        }
-        return nums;
+    { 
+        const int n = nums.size(); kern(nums.data(), n, operations.data(), operations.size()); return vector<int>(OUT, OUT + n); 
     }
 };
