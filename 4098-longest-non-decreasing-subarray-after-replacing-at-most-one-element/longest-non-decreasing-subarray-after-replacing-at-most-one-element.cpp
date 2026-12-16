@@ -3,45 +3,16 @@ class Solution
 public:
     int longestSubarray(vector<int>& nums) 
     {
-        int n = static_cast<int>(nums.size());
-        if (n <= 2) 
-        {
-            return n;
-        }
+        int N = size(nums);
+        if (N <= 2) return N;
 
-        vector<int> pref(n, 1);
-        vector<int> suff(n, 1);
-        int ans = 1;
-
-        for (int i = 1; i < n; ++i) 
+        int best = 2, p = -(nums[0] <= nums[1]);
+        for (int i = 2, j = p+1; i < N; ++i) if (nums[i-1] > nums[i]) 
         {
-            if (nums[i - 1] <= nums[i]) 
-            {
-                pref[i] = pref[i - 1] + 1;
-            }
-            ans = max(ans, pref[i]);
+            best = max(best, i - p);
+            p = nums[i-2] <= nums[i] || i+1 < N && nums[i-1] <= nums[i+1] ? j : i-1;
+            j = i;
         }
-
-        for (int i = n - 2; i >= 0; --i) 
-        {
-            if (nums[i] <= nums[i + 1]) 
-            {
-                suff[i] = suff[i + 1] + 1;
-            }
-            ans = max(ans, suff[i]);
-        }
-
-        for (int i = 0; i < n; ++i) 
-        {
-            int left = (i > 0) ? pref[i - 1] : 0;
-            int right = (i + 1 < n) ? suff[i + 1] : 0;
-            ans = max(ans, left + 1);
-            ans = max(ans, 1 + right);
-            if (i > 0 && i + 1 < n && nums[i - 1] <= nums[i + 1]) 
-            {
-                ans = max(ans, left + 1 + right);
-            }
-        }
-        return ans;
+        return p < 0 ? N : max(best, N-p);
     }
 };
