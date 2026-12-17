@@ -1,59 +1,58 @@
 class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
-        int n = static_cast<int>(nums.size());
-        if (n <= 2) return n;
+        const int N = static_cast<int>(nums.size());
+        const int* __restrict p = nums.data();
 
-        vector<int> leftLen(n, 1), rightLen(n, 1);
-        leftLen[1] = 2;
-        for (int i = 2; i < n; ++i) {
-            long long d1 = static_cast<long long>(nums[i - 1]) - nums[i - 2];
-            long long d2 = static_cast<long long>(nums[i]) - nums[i - 1];
-            leftLen[i] = (d1 == d2) ? (leftLen[i - 1] + 1) : 2;
-        }
+        int res = 3, l = 0;
+        int prev = p[1];
+        int d = prev - p[0];
 
-        rightLen[n - 2] = 2;
-        for (int i = n - 3; i >= 0; --i) {
-            long long d1 = static_cast<long long>(nums[i + 1]) - nums[i];
-            long long d2 = static_cast<long long>(nums[i + 2]) - nums[i + 1];
-            rightLen[i] = (d1 == d2) ? (rightLen[i + 1] + 1) : 2;
-        }
-
-        int ans = 2;
-        for (int i = 0; i < n; ++i) 
-        {
-            ans = max(ans, leftLen[i]);
-            ans = max(ans, rightLen[i]);
-
-            if (i > 0) 
-            {
-                ans = max(ans, leftLen[i - 1] + 1);
-            }
-            if (i + 1 < n) 
-            {
-                ans = max(ans, rightLen[i + 1] + 1);
+        for (int r = 2; r < N; ++r) {
+            const int cur = p[r];
+            const int d2 = cur - prev;
+            if (d2 == d) {
+                prev = cur;
+                continue;
             }
 
-            if (i > 0 && i + 1 < n) 
-            {
-                long long diff = static_cast<long long>(nums[i + 1]) - nums[i - 1];
-                if (diff % 2 == 0) 
-                {
-                    long long d = diff / 2;
-                    int lCount = 1;
-                    if (i >= 2 && static_cast<long long>(nums[i - 1]) - nums[i - 2] == d) 
-                    {
-                        lCount = leftLen[i - 1];
-                    }
-                    int rCount = 1;
-                    if (i + 2 < n && static_cast<long long>(nums[i + 2]) - nums[i + 1] == d) 
-                    {
-                        rCount = rightLen[i + 1];
-                    }
-                    ans = max(ans, lCount + rCount + 1);
+            const int two_d = d + d;
+            if (r + 1 < N && (p[r + 1] - prev) == two_d) {
+                int i = r + 2;
+                int i_prev = p[r + 1];
+                while (i < N && p[i] - i_prev == d) {
+                    i_prev = p[i];
+                    ++i;
                 }
+                if (i - l > res) res = i - l;
+                if (i > r + 2) {
+                    l = r + 1;
+                    r = i - 1;
+                    prev = i_prev;
+                    if (N - l + 2 <= res) return res;
+                    continue;
+                }
+            } else if (l > 1 && (p[l] - p[l - 2]) == two_d) {
+                if (r - l + 2 > res) res = r - l + 2;
+            } else {
+                if (r - l + 1 > res) res = r - l + 1;
             }
+
+            d = d2;
+            l = r - 1;
+            prev = cur;
+            if (N - l + 2 <= res) return res;
         }
-        return ans;
+
+        if (l > 1 && (p[l] - p[l - 2]) == d + d) 
+        {
+            if (N - l + 2 > res) res = N - l + 2;
+        } 
+        else 
+        {
+            const int tail = N - l + (l > 0);
+            if (tail > res) res = tail;
+        }
+        return res;
     }
 };
