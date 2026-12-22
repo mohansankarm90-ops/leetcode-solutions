@@ -1,24 +1,33 @@
-class Solution 
-{
+class Solution {
 public:
-    int canCompleteCircuit(vector<int>& gas, vector<int>& cost) 
-    {
-        int total_tank = 0;
-        int curr_tank = 0;
-        int start = 0;
+    int canCompleteCircuit(vector<int>& gas, vector<int>& cost) {
 
-        for (int i = 0; i < static_cast<int>(gas.size()); ++i) 
+        int total_gas=0;
+
+        for(int i=0;i<gas.size();i++)
         {
-            int diff = gas[i] - cost[i];
-            total_tank += diff;
-            curr_tank += diff;
-
-            if (curr_tank < 0) 
-            {
-                start = i + 1;
-                curr_tank = 0;
-            }
+            gas[i]=gas[i]-cost[i];
+            total_gas+=gas[i];
         }
-        return total_tank >= 0 ? start : -1;
+
+        if(total_gas<0)
+        return -1;
+
+        int energy=0;
+        int st=0;
+
+        for(int i=0;i<gas.size();i++ )
+        {
+            energy+=gas[i];
+
+            if(energy<0)
+            {
+                st=i+1;
+                energy=0;
+            }
+
+        }
+        return st;
+        
     }
 };
