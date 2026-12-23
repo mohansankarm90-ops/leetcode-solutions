@@ -1,22 +1,19 @@
 class Solution 
 {
 public:
-    long long appealSum(string s) 
+    long long appealSum(const string& s) 
     {
-        long long last[26];
-        fill(begin(last), end(last), -1LL);
+        int last[26];
+        fill_n(last, 26, -1);
 
-        long long cur = 0;
+        const int n = static_cast<int>(s.size());
         long long ans = 0;
-
-        for (int i = 0; i < static_cast<int>(s.size()); ++i) 
+        for (int i = 0; i < n; ++i) 
         {
-            int c = s[i] - 'a';
-            cur += i - last[c];
+            const int c = static_cast<unsigned char>(s[i]) - 'a';
+            ans += static_cast<long long>(n - i) * (i - last[c]);
             last[c] = i;
-            ans += cur;
         }
-
         return ans;
     }
 };
