@@ -12,7 +12,7 @@ Automated archive of my Data Structures & Algorithms practice on [LeetCode](http
 * Historical submissions synced from Day 1 with original timestamps.
 * Ongoing daily submissions synced automatically via **LeetSync**.
 
-## 📚 Solved Problems (119)
+## 📚 Solved Problems (120)
 
 | problem_num | Problem | Language |
 |---|---|----
@@ -31,107 +31,108 @@ Automated archive of my Data Structures & Algorithms practice on [LeetCode](http
 | 13 | [26 Remove Duplicates From Sorted Array](./26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.cpp) | C++ |
 | 14 | [27 Remove Element](./27-remove-element/remove-element.cpp) | C++ |
 | 15 | [274 H Index](./274-h-index/h-index.cpp) | C++ |
-| 16 | [3765 Minimum Cost To Divide Array Into Subarrays](./3765-minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) | C++ |
-| 17 | [380 Insert Delete Getrandom O1](./380-insert-delete-getrandom-o1/insert-delete-getrandom-o1.cpp) | C++ |
-| 18 | [3871 Minimum Deletions For At Most K Distinct Characters](./3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) | C++ |
-| 19 | [4098 Longest Non Decreasing Subarray After Replacing At Most One Element](./4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) | C++ |
-| 20 | [4101 Maximum Product Of Three Elements After One Replacement](./4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) | C++ |
-| 21 | [4230 Longest Arithmetic Sequence After Changing At Most One Element](./4230-longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) | C++ |
-| 22 | [4346 Subsequence After One Replacement](./4346-subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) | C++ |
-| 23 | [45 Jump Game Ii](./45-jump-game-ii/jump-game-ii.cpp) | C++ |
-| 24 | [55 Jump Game](./55-jump-game/jump-game.cpp) | C++ |
-| 25 | [739 Daily Temperatures](./739-daily-temperatures/daily-temperatures.cpp) | C++ |
-| 26 | [80 Remove Duplicates From Sorted Array Ii](./80-remove-duplicates-from-sorted-array-ii/remove-duplicates-from-sorted-array-ii.cpp) | C++ |
-| 27 | [88 Merge Sorted Array](./88-merge-sorted-array/merge-sorted-array.cpp) | C++ |
-| 28 | [937 Online Stock Span](./937-online-stock-span/online-stock-span.cpp) | C++ |
-| 29 | [Apply Discount Every N Orders](./apply-discount-every-n-orders/solution.cpp) | C++ |
-| 30 | [Asteroid Collision](./asteroid-collision/solution.cpp) | C++ |
-| 31 | [Best Time To Buy And Sell Stock With Transaction Fee](./best-time-to-buy-and-sell-stock-with-transaction-fee/solution.cpp) | C++ |
-| 32 | [Binary Tree Right Side View](./binary-tree-right-side-view/solution.cpp) | C++ |
-| 33 | [Can Place Flowers](./can-place-flowers/solution.c) | C |
-| 34 | [Combination Sum Iii](./combination-sum-iii/solution.cpp) | C++ |
-| 35 | [Container With Most Water](./container-with-most-water/solution.cpp) | C++ |
-| 36 | [Count Commas In Range](./count-commas-in-range/solution.cpp) | C++ |
-| 37 | [Count Commas In Range Ii](./count-commas-in-range-ii/solution.cpp) | C++ |
-| 38 | [Count Good Integers In A Range](./count-good-integers-in-a-range/solution.c) | C |
-| 39 | [Count Good Nodes In Binary Tree](./count-good-nodes-in-binary-tree/solution.cpp) | C++ |
-| 40 | [Counting Bits](./counting-bits/solution.cpp) | C++ |
-| 41 | [Create Grid With Exactly One Path](./create-grid-with-exactly-one-path/solution.c) | C |
-| 42 | [Decode String](./decode-string/solution.cpp) | C++ |
-| 43 | [Delete Node In A Bst](./delete-node-in-a-bst/solution.cpp) | C++ |
-| 44 | [Delete The Middle Node Of A Linked List](./delete-the-middle-node-of-a-linked-list/solution.cpp) | C++ |
-| 45 | [Determine If Two Strings Are Close](./determine-if-two-strings-are-close/solution.cpp) | C++ |
-| 46 | [Difference Between Element Sum And Digit Sum Of An Array](./difference-between-element-sum-and-digit-sum-of-an-array/solution.cpp) | C++ |
-| 47 | [Domino And Tromino Tiling](./domino-and-tromino-tiling/solution.cpp) | C++ |
-| 48 | [Dota2 Senate](./dota2-senate/solution.cpp) | C++ |
-| 49 | [Edit Distance](./edit-distance/solution.cpp) | C++ |
-| 50 | [Equal Row And Column Pairs](./equal-row-and-column-pairs/solution.cpp) | C++ |
-| 51 | [Evaluate Division](./evaluate-division/solution.cpp) | C++ |
-| 52 | [Find Peak Element](./find-peak-element/solution.cpp) | C++ |
-| 53 | [Find Pivot Index](./find-pivot-index/solution.cpp) | C++ |
-| 54 | [Find The Difference Of Two Arrays](./find-the-difference-of-two-arrays/solution.cpp) | C++ |
-| 55 | [Find The Highest Altitude](./find-the-highest-altitude/solution.cpp) | C++ |
-| 56 | [Finish Time Of Tasks I](./finish-time-of-tasks-i/solution.c) | C |
-| 57 | [First Matching Character From Both Ends](./first-matching-character-from-both-ends/solution.cpp) | C++ |
-| 58 | [Greatest Common Divisor Of Strings](./greatest-common-divisor-of-strings/solution.cpp) | C++ |
-| 59 | [Guess Number Higher Or Lower](./guess-number-higher-or-lower/solution.cpp) | C++ |
-| 60 | [House Robber](./house-robber/solution.cpp) | C++ |
-| 61 | [Implement Trie Prefix Tree](./implement-trie-prefix-tree/solution.cpp) | C++ |
-| 62 | [Increasing Triplet Subsequence](./increasing-triplet-subsequence/solution.cpp) | C++ |
-| 63 | [Is Subsequence](./is-subsequence/solution.cpp) | C++ |
-| 64 | [Keys And Rooms](./keys-and-rooms/solution.cpp) | C++ |
-| 65 | [Kids With The Greatest Number Of Candies](./kids-with-the-greatest-number-of-candies/solution.c) | C |
-| 66 | [Koko Eating Bananas](./koko-eating-bananas/solution.cpp) | C++ |
-| 67 | [Kth Largest Element In An Array](./kth-largest-element-in-an-array/solution.cpp) | C++ |
-| 68 | [Leaf Similar Trees](./leaf-similar-trees/solution.cpp) | C++ |
-| 69 | [Letter Combinations Of A Phone Number](./letter-combinations-of-a-phone-number/solution.cpp) | C++ |
-| 70 | [Longest Common Subsequence](./longest-common-subsequence/solution.cpp) | C++ |
-| 71 | [Longest Subarray Of 1S After Deleting One Element](./longest-subarray-of-1s-after-deleting-one-element/solution.cpp) | C++ |
-| 72 | [Longest Zigzag Path In A Binary Tree](./longest-zigzag-path-in-a-binary-tree/solution.cpp) | C++ |
-| 73 | [Lowest Common Ancestor Of A Binary Tree](./lowest-common-ancestor-of-a-binary-tree/solution.cpp) | C++ |
-| 74 | [Max Consecutive Ones Iii](./max-consecutive-ones-iii/solution.cpp) | C++ |
-| 75 | [Max Number Of K Sum Pairs](./max-number-of-k-sum-pairs/solution.cpp) | C++ |
-| 76 | [Maximum Average Subarray I](./maximum-average-subarray-i/solution.cpp) | C++ |
-| 77 | [Maximum Depth Of Binary Tree](./maximum-depth-of-binary-tree/solution.cpp) | C++ |
-| 78 | [Maximum Level Sum Of A Binary Tree](./maximum-level-sum-of-a-binary-tree/solution.cpp) | C++ |
-| 79 | [Maximum Number Of Items From Sale Ii](./maximum-number-of-items-from-sale-ii/solution.cpp) | C++ |
-| 80 | [Maximum Number Of Vowels In A Substring Of Given Length](./maximum-number-of-vowels-in-a-substring-of-given-length/solution.cpp) | C++ |
-| 81 | [Maximum Subsequence Score](./maximum-subsequence-score/solution.cpp) | C++ |
-| 82 | [Maximum Twin Sum Of A Linked List](./maximum-twin-sum-of-a-linked-list/solution.cpp) | C++ |
-| 83 | [Merge Strings Alternately](./merge-strings-alternately/solution.cpp) | C++ |
-| 84 | [Min Cost Climbing Stairs](./min-cost-climbing-stairs/solution.cpp) | C++ |
-| 85 | [Minimum Average Difference](./minimum-average-difference/solution.cpp) | C++ |
-| 86 | [Minimum Flips To Make A Or B Equal To C](./minimum-flips-to-make-a-or-b-equal-to-c/solution.cpp) | C++ |
-| 87 | [Minimum Lights To Illuminate A Road](./minimum-lights-to-illuminate-a-road/solution.c) | C |
-| 88 | [Minimum Number Of Arrows To Burst Balloons](./minimum-number-of-arrows-to-burst-balloons/solution.cpp) | C++ |
-| 89 | [Minimum Number Of Food Buckets To Feed The Hamsters](./minimum-number-of-food-buckets-to-feed-the-hamsters/solution.cpp) | C++ |
-| 90 | [Move Zeroes](./move-zeroes/solution.cpp) | C++ |
-| 91 | [N Th Tribonacci Number](./n-th-tribonacci-number/solution.cpp) | C++ |
-| 92 | [Nearest Exit From Entrance In Maze](./nearest-exit-from-entrance-in-maze/solution.cpp) | C++ |
-| 93 | [Non Overlapping Intervals](./non-overlapping-intervals/solution.cpp) | C++ |
-| 94 | [Number Of Provinces](./number-of-provinces/solution.cpp) | C++ |
-| 95 | [Number Of Recent Calls](./number-of-recent-calls/solution.cpp) | C++ |
-| 96 | [Odd Even Linked List](./odd-even-linked-list/solution.cpp) | C++ |
-| 97 | [Path Sum Iii](./path-sum-iii/solution.cpp) | C++ |
-| 98 | [Process Restricted Friend Requests](./process-restricted-friend-requests/solution.cpp) | C++ |
-| 99 | [Product Of Array Except Self](./product-of-array-except-self/solution.cpp) | C++ |
-| 100 | [Removing Stars From A String](./removing-stars-from-a-string/solution.cpp) | C++ |
-| 101 | [Reorder Routes To Make All Paths Lead To The City Zero](./reorder-routes-to-make-all-paths-lead-to-the-city-zero/solution.cpp) | C++ |
-| 102 | [Resulting String After Adjacent Removals](./resulting-string-after-adjacent-removals/solution.cpp) | C++ |
-| 103 | [Reverse Linked List](./reverse-linked-list/solution.cpp) | C++ |
-| 104 | [Reverse Vowels Of A String](./reverse-vowels-of-a-string/solution.cpp) | C++ |
-| 105 | [Reverse Words In A String](./reverse-words-in-a-string/solution.cpp) | C++ |
-| 106 | [Rotting Oranges](./rotting-oranges/solution.cpp) | C++ |
-| 107 | [Search In A Binary Search Tree](./search-in-a-binary-search-tree/solution.cpp) | C++ |
-| 108 | [Search Suggestions System](./search-suggestions-system/solution.cpp) | C++ |
-| 109 | [Single Number](./single-number/solution.cpp) | C++ |
-| 110 | [Smallest Number In Infinite Set](./smallest-number-in-infinite-set/solution.cpp) | C++ |
-| 111 | [Smallest String With Swaps](./smallest-string-with-swaps/solution.cpp) | C++ |
-| 112 | [Sort Items By Groups Respecting Dependencies](./sort-items-by-groups-respecting-dependencies/solution.cpp) | C++ |
-| 113 | [String Compression](./string-compression/solution.cpp) | C++ |
-| 114 | [Successful Pairs Of Spells And Potions](./successful-pairs-of-spells-and-potions/solution.cpp) | C++ |
-| 115 | [Total Cost To Hire K Workers](./total-cost-to-hire-k-workers/solution.cpp) | C++ |
-| 116 | [Ugly Number Iii](./ugly-number-iii/solution.cpp) | C++ |
-| 117 | [Unique Number Of Occurrences](./unique-number-of-occurrences/solution.cpp) | C++ |
-| 118 | [Unique Paths](./unique-paths/solution.cpp) | C++ |
-| 119 | [Valid Arrangement Of Pairs](./valid-arrangement-of-pairs/solution.cpp) | C++ |
+| 16 | [319 Bulb Switcher](./319-bulb-switcher/bulb-switcher.cpp) | C++ |
+| 17 | [3765 Minimum Cost To Divide Array Into Subarrays](./3765-minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) | C++ |
+| 18 | [380 Insert Delete Getrandom O1](./380-insert-delete-getrandom-o1/insert-delete-getrandom-o1.cpp) | C++ |
+| 19 | [3871 Minimum Deletions For At Most K Distinct Characters](./3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) | C++ |
+| 20 | [4098 Longest Non Decreasing Subarray After Replacing At Most One Element](./4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) | C++ |
+| 21 | [4101 Maximum Product Of Three Elements After One Replacement](./4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) | C++ |
+| 22 | [4230 Longest Arithmetic Sequence After Changing At Most One Element](./4230-longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) | C++ |
+| 23 | [4346 Subsequence After One Replacement](./4346-subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) | C++ |
+| 24 | [45 Jump Game Ii](./45-jump-game-ii/jump-game-ii.cpp) | C++ |
+| 25 | [55 Jump Game](./55-jump-game/jump-game.cpp) | C++ |
+| 26 | [739 Daily Temperatures](./739-daily-temperatures/daily-temperatures.cpp) | C++ |
+| 27 | [80 Remove Duplicates From Sorted Array Ii](./80-remove-duplicates-from-sorted-array-ii/remove-duplicates-from-sorted-array-ii.cpp) | C++ |
+| 28 | [88 Merge Sorted Array](./88-merge-sorted-array/merge-sorted-array.cpp) | C++ |
+| 29 | [937 Online Stock Span](./937-online-stock-span/online-stock-span.cpp) | C++ |
+| 30 | [Apply Discount Every N Orders](./apply-discount-every-n-orders/solution.cpp) | C++ |
+| 31 | [Asteroid Collision](./asteroid-collision/solution.cpp) | C++ |
+| 32 | [Best Time To Buy And Sell Stock With Transaction Fee](./best-time-to-buy-and-sell-stock-with-transaction-fee/solution.cpp) | C++ |
+| 33 | [Binary Tree Right Side View](./binary-tree-right-side-view/solution.cpp) | C++ |
+| 34 | [Can Place Flowers](./can-place-flowers/solution.c) | C |
+| 35 | [Combination Sum Iii](./combination-sum-iii/solution.cpp) | C++ |
+| 36 | [Container With Most Water](./container-with-most-water/solution.cpp) | C++ |
+| 37 | [Count Commas In Range](./count-commas-in-range/solution.cpp) | C++ |
+| 38 | [Count Commas In Range Ii](./count-commas-in-range-ii/solution.cpp) | C++ |
+| 39 | [Count Good Integers In A Range](./count-good-integers-in-a-range/solution.c) | C |
+| 40 | [Count Good Nodes In Binary Tree](./count-good-nodes-in-binary-tree/solution.cpp) | C++ |
+| 41 | [Counting Bits](./counting-bits/solution.cpp) | C++ |
+| 42 | [Create Grid With Exactly One Path](./create-grid-with-exactly-one-path/solution.c) | C |
+| 43 | [Decode String](./decode-string/solution.cpp) | C++ |
+| 44 | [Delete Node In A Bst](./delete-node-in-a-bst/solution.cpp) | C++ |
+| 45 | [Delete The Middle Node Of A Linked List](./delete-the-middle-node-of-a-linked-list/solution.cpp) | C++ |
+| 46 | [Determine If Two Strings Are Close](./determine-if-two-strings-are-close/solution.cpp) | C++ |
+| 47 | [Difference Between Element Sum And Digit Sum Of An Array](./difference-between-element-sum-and-digit-sum-of-an-array/solution.cpp) | C++ |
+| 48 | [Domino And Tromino Tiling](./domino-and-tromino-tiling/solution.cpp) | C++ |
+| 49 | [Dota2 Senate](./dota2-senate/solution.cpp) | C++ |
+| 50 | [Edit Distance](./edit-distance/solution.cpp) | C++ |
+| 51 | [Equal Row And Column Pairs](./equal-row-and-column-pairs/solution.cpp) | C++ |
+| 52 | [Evaluate Division](./evaluate-division/solution.cpp) | C++ |
+| 53 | [Find Peak Element](./find-peak-element/solution.cpp) | C++ |
+| 54 | [Find Pivot Index](./find-pivot-index/solution.cpp) | C++ |
+| 55 | [Find The Difference Of Two Arrays](./find-the-difference-of-two-arrays/solution.cpp) | C++ |
+| 56 | [Find The Highest Altitude](./find-the-highest-altitude/solution.cpp) | C++ |
+| 57 | [Finish Time Of Tasks I](./finish-time-of-tasks-i/solution.c) | C |
+| 58 | [First Matching Character From Both Ends](./first-matching-character-from-both-ends/solution.cpp) | C++ |
+| 59 | [Greatest Common Divisor Of Strings](./greatest-common-divisor-of-strings/solution.cpp) | C++ |
+| 60 | [Guess Number Higher Or Lower](./guess-number-higher-or-lower/solution.cpp) | C++ |
+| 61 | [House Robber](./house-robber/solution.cpp) | C++ |
+| 62 | [Implement Trie Prefix Tree](./implement-trie-prefix-tree/solution.cpp) | C++ |
+| 63 | [Increasing Triplet Subsequence](./increasing-triplet-subsequence/solution.cpp) | C++ |
+| 64 | [Is Subsequence](./is-subsequence/solution.cpp) | C++ |
+| 65 | [Keys And Rooms](./keys-and-rooms/solution.cpp) | C++ |
+| 66 | [Kids With The Greatest Number Of Candies](./kids-with-the-greatest-number-of-candies/solution.c) | C |
+| 67 | [Koko Eating Bananas](./koko-eating-bananas/solution.cpp) | C++ |
+| 68 | [Kth Largest Element In An Array](./kth-largest-element-in-an-array/solution.cpp) | C++ |
+| 69 | [Leaf Similar Trees](./leaf-similar-trees/solution.cpp) | C++ |
+| 70 | [Letter Combinations Of A Phone Number](./letter-combinations-of-a-phone-number/solution.cpp) | C++ |
+| 71 | [Longest Common Subsequence](./longest-common-subsequence/solution.cpp) | C++ |
+| 72 | [Longest Subarray Of 1S After Deleting One Element](./longest-subarray-of-1s-after-deleting-one-element/solution.cpp) | C++ |
+| 73 | [Longest Zigzag Path In A Binary Tree](./longest-zigzag-path-in-a-binary-tree/solution.cpp) | C++ |
+| 74 | [Lowest Common Ancestor Of A Binary Tree](./lowest-common-ancestor-of-a-binary-tree/solution.cpp) | C++ |
+| 75 | [Max Consecutive Ones Iii](./max-consecutive-ones-iii/solution.cpp) | C++ |
+| 76 | [Max Number Of K Sum Pairs](./max-number-of-k-sum-pairs/solution.cpp) | C++ |
+| 77 | [Maximum Average Subarray I](./maximum-average-subarray-i/solution.cpp) | C++ |
+| 78 | [Maximum Depth Of Binary Tree](./maximum-depth-of-binary-tree/solution.cpp) | C++ |
+| 79 | [Maximum Level Sum Of A Binary Tree](./maximum-level-sum-of-a-binary-tree/solution.cpp) | C++ |
+| 80 | [Maximum Number Of Items From Sale Ii](./maximum-number-of-items-from-sale-ii/solution.cpp) | C++ |
+| 81 | [Maximum Number Of Vowels In A Substring Of Given Length](./maximum-number-of-vowels-in-a-substring-of-given-length/solution.cpp) | C++ |
+| 82 | [Maximum Subsequence Score](./maximum-subsequence-score/solution.cpp) | C++ |
+| 83 | [Maximum Twin Sum Of A Linked List](./maximum-twin-sum-of-a-linked-list/solution.cpp) | C++ |
+| 84 | [Merge Strings Alternately](./merge-strings-alternately/solution.cpp) | C++ |
+| 85 | [Min Cost Climbing Stairs](./min-cost-climbing-stairs/solution.cpp) | C++ |
+| 86 | [Minimum Average Difference](./minimum-average-difference/solution.cpp) | C++ |
+| 87 | [Minimum Flips To Make A Or B Equal To C](./minimum-flips-to-make-a-or-b-equal-to-c/solution.cpp) | C++ |
+| 88 | [Minimum Lights To Illuminate A Road](./minimum-lights-to-illuminate-a-road/solution.c) | C |
+| 89 | [Minimum Number Of Arrows To Burst Balloons](./minimum-number-of-arrows-to-burst-balloons/solution.cpp) | C++ |
+| 90 | [Minimum Number Of Food Buckets To Feed The Hamsters](./minimum-number-of-food-buckets-to-feed-the-hamsters/solution.cpp) | C++ |
+| 91 | [Move Zeroes](./move-zeroes/solution.cpp) | C++ |
+| 92 | [N Th Tribonacci Number](./n-th-tribonacci-number/solution.cpp) | C++ |
+| 93 | [Nearest Exit From Entrance In Maze](./nearest-exit-from-entrance-in-maze/solution.cpp) | C++ |
+| 94 | [Non Overlapping Intervals](./non-overlapping-intervals/solution.cpp) | C++ |
+| 95 | [Number Of Provinces](./number-of-provinces/solution.cpp) | C++ |
+| 96 | [Number Of Recent Calls](./number-of-recent-calls/solution.cpp) | C++ |
+| 97 | [Odd Even Linked List](./odd-even-linked-list/solution.cpp) | C++ |
+| 98 | [Path Sum Iii](./path-sum-iii/solution.cpp) | C++ |
+| 99 | [Process Restricted Friend Requests](./process-restricted-friend-requests/solution.cpp) | C++ |
+| 100 | [Product Of Array Except Self](./product-of-array-except-self/solution.cpp) | C++ |
+| 101 | [Removing Stars From A String](./removing-stars-from-a-string/solution.cpp) | C++ |
+| 102 | [Reorder Routes To Make All Paths Lead To The City Zero](./reorder-routes-to-make-all-paths-lead-to-the-city-zero/solution.cpp) | C++ |
+| 103 | [Resulting String After Adjacent Removals](./resulting-string-after-adjacent-removals/solution.cpp) | C++ |
+| 104 | [Reverse Linked List](./reverse-linked-list/solution.cpp) | C++ |
+| 105 | [Reverse Vowels Of A String](./reverse-vowels-of-a-string/solution.cpp) | C++ |
+| 106 | [Reverse Words In A String](./reverse-words-in-a-string/solution.cpp) | C++ |
+| 107 | [Rotting Oranges](./rotting-oranges/solution.cpp) | C++ |
+| 108 | [Search In A Binary Search Tree](./search-in-a-binary-search-tree/solution.cpp) | C++ |
+| 109 | [Search Suggestions System](./search-suggestions-system/solution.cpp) | C++ |
+| 110 | [Single Number](./single-number/solution.cpp) | C++ |
+| 111 | [Smallest Number In Infinite Set](./smallest-number-in-infinite-set/solution.cpp) | C++ |
+| 112 | [Smallest String With Swaps](./smallest-string-with-swaps/solution.cpp) | C++ |
+| 113 | [Sort Items By Groups Respecting Dependencies](./sort-items-by-groups-respecting-dependencies/solution.cpp) | C++ |
+| 114 | [String Compression](./string-compression/solution.cpp) | C++ |
+| 115 | [Successful Pairs Of Spells And Potions](./successful-pairs-of-spells-and-potions/solution.cpp) | C++ |
+| 116 | [Total Cost To Hire K Workers](./total-cost-to-hire-k-workers/solution.cpp) | C++ |
+| 117 | [Ugly Number Iii](./ugly-number-iii/solution.cpp) | C++ |
+| 118 | [Unique Number Of Occurrences](./unique-number-of-occurrences/solution.cpp) | C++ |
+| 119 | [Unique Paths](./unique-paths/solution.cpp) | C++ |
+| 120 | [Valid Arrangement Of Pairs](./valid-arrangement-of-pairs/solution.cpp) | C++ |
