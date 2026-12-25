@@ -1,7 +1,9 @@
 class Solution {
 public:
-    int romanToInt(string s) {
-        auto val = [](char c) {
+    int romanToInt(string s) 
+    {
+        auto val = [](char c) 
+        {
             switch (c) {
                 case 'I': return 1;
                 case 'V': return 5;
@@ -16,11 +18,15 @@ public:
 
         int total = 0;
         int n = static_cast<int>(s.size());
-        for (int i = 0; i < n; ++i) {
+        for (int i = 0; i < n; ++i) 
+        {
             int curr = val(s[i]);
-            if (i + 1 < n && curr < val(s[i + 1])) {
+            if (i + 1 < n && curr < val(s[i + 1])) 
+            {
                 total -= curr;
-            } else {
+            } 
+            else 
+            {
                 total += curr;
             }
         }
